@@ -1,41 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Marquee Animation</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form id="inputform">
+      <label for="imageinput">Enter the image address</label>
+      <input
+        type="text"
+        id="imageinput"
+        placeholder="Enter the image address"
+        autocomplete="off"
+      />
+    <button>Add to the Marquee</button>
+
+      
+    </form>
     <div id="marquee-window">
-        <div class="marquee-track">
-            <div class="marquee-items">
-                <img src="./AAPL.D.svg" alt="AAPL Logo">
-            </div>
-            <div class="marquee-items">
-                <img src="./AMZN_BIG.D.svg" alt="AMZN Logo">
-            </div>
-            <div class="marquee-items">
-                <img src="./GOOG.svg" alt="GOOG Logo">
-            </div>
-            <div class="marquee-items">
-                <img src="./MSFT_BIG.svg" alt="">
-            </div>
+      <div class="marquee-track">
+        <div class="marquee-items">
+          <img src="./AAPL.D.svg" alt="AAPL Logo" />
         </div>
-        <div class="marquee-track">
-            <div class="marquee-items">
-                <img src="./AAPL.D.svg" alt="AAPL Logo">
-            </div>
-            <div class="marquee-items">
-                <img src="./AMZN_BIG.D.svg" alt="AMZN Logo">
-            </div>
-            <div class="marquee-items">
-                <img src="./GOOG.svg" alt="GOOG Logo">
-            </div>
-            <div class="marquee-items">
-                <img src="./MSFT_BIG.svg" alt="MSFT Logo">
-            </div>
+        <div class="marquee-items">
+          <img src="./AMZN_BIG.D.svg" alt="AMZN Logo" />
         </div>
+        <div class="marquee-items">
+          <img src="./GOOG.svg" alt="GOOG Logo" />
+        </div>
+        <div class="marquee-items">
+          <img src="./MSFT_BIG.svg" alt="" />
+        </div>
+      </div>
+      <div class="marquee-track">
+        <div class="marquee-items">
+          <img src="./AAPL.D.svg" alt="AAPL Logo" />
+        </div>
+        <div class="marquee-items">
+          <img src="./AMZN_BIG.D.svg" alt="AMZN Logo" />
+        </div>
+        <div class="marquee-items">
+          <img src="./GOOG.svg" alt="GOOG Logo" />
+        </div>
+        <div class="marquee-items">
+          <img src="./MSFT_BIG.svg" alt="MSFT Logo" />
+        </div>
+      </div>
     </div>
-</body>
+
+    <script src="index.js"></script>
+  </body>
 </html>
