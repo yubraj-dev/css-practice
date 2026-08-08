@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#marquee-window{
+    height: 20vh;
+    width: 100vw;
+    background-color: blue;
+    display: flex;
+    overflow: hidden;
+    position: fixed;
+}
+
+
+.marquee-track{
+    height: 100%;
+    width: 100%;
+    background-color: green;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    animation: marquee-animation 3s linear infinite;
+
+}
+.marquee-items{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+}
+
+.marquee-items:nth-child(1){
+    background-color: aliceblue;
+}
+
+.marquee-items:nth-child(2){
+    background-color: rgb(55, 62, 68);
+}
+.marquee-items:nth-child(3){
+    background-color: rgb(59, 93, 122);
+}
+.marquee-items:nth-child(4){
+    background-color: rgb(53, 114, 167);
+}
+
+
+@keyframes marquee-animation {
+    from{
+        transform: translateX(0%);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
