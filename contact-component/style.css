@@ -1,0 +1,68 @@
+html, body {
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Center the form at the center of the window */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+input::placeholder-shown{
+    color: grey;
+    
+}
+
+input::placeholder, textarea::placeholder{
+    text-indent: 5px;
+}
+
+
+input, textarea{
+    border: 2px solid grey;
+    border-radius: 0px;
+    height: 30px;
+    box-sizing: border-box; 
+    padding-left: 10px;
+    display: block;
+    margin-bottom: 15px;
+    
+
+}
+
+input{
+    width: 225px;
+}
+
+textarea{
+    height: 100px;
+    width: 225px;
+}
+
+button{
+    color: white;
+    background-color: black;
+    padding: 10px 36px;
+    width: 225px;
+}
+
+aside{
+    margin-left: 30px;
+    width: 400px;
+}
+
+h1{
+    background-color: #9e0723;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 5px 0px;
+
+}
